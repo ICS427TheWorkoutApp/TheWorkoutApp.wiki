@@ -36,3 +36,8 @@ Get familiar with everybody in this community through their profile
 ![](https://res.cloudinary.com/djoahlpoc/image/upload/v1714589043/dmejvcaxxgadwmwqulde.png)
 
 ## Running the repo
+
+1. Meteor npm install
+2. Meteor npm run start
+
+Side note: if needed to reset database, use meteor reset 
